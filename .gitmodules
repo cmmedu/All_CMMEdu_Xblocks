@@ -1,0 +1,33 @@
+[submodule "cmmedu-ordertable-xblock"]
+	path = cmmedu-ordertable-xblock
+	url = https://github.com/cmmedu/cmmedu-ordertable-xblock.git
+[submodule "cmmedu-tablelonginput-xblock"]
+	path = cmmedu-tablelonginput-xblock
+	url = https://github.com/cmmedu/cmmedu-tablelonginput-xblock.git
+[submodule "eol-conditional-xblock"]
+	path = eol-conditional-xblock
+	url = https://github.com/cmmedu/eol-conditional-xblock.git
+[submodule "eol-container-xblock"]
+	path = eol-container-xblock
+	url = https://github.com/cmmedu/eol-container-xblock.git
+[submodule "eol-dialogs-question-xblock"]
+	path = eol-dialogs-question-xblock
+	url = https://github.com/cmmedu/eol-dialogs-question-xblock.git
+[submodule "eol-dialogs-xblock"]
+	path = eol-dialogs-xblock
+	url = https://github.com/cmmedu/eol-dialogs-xblock.git
+[submodule "eol-persistent-tab-xblock"]
+	path = eol-persistent-tab-xblock
+	url = https://github.com/cmmedu/eol-persistent-tab-xblock.git
+[submodule "eol-question-xblock"]
+	path = eol-question-xblock
+	url = https://github.com/cmmedu/eol-question-xblock.git
+[submodule "eol-vof-xblock"]
+	path = eol-vof-xblock
+	url = https://github.com/cmmedu/eol-vof-xblock.git
+[submodule "iaa-xblock"]
+	path = iaa-xblock
+	url = https://github.com/cmmedu/iaa-xblock.git
+[submodule "iterative-xblock"]
+	path = iterative-xblock
+	url = https://github.com/cmmedu/iterative-xblock.git
